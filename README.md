@@ -11,11 +11,11 @@ A modular suite built with **Python**, **PyVista / VTK**, **Qt6 (PySide6)**, and
 
 | Tool | Role | Key Capabilities |
 | :--- | :--- | :--- |
-| **[OrbVista](https://github.com/OrbVista)** | Interactive 3D Workstation | Volumetric visualization (MOs, ESP, Spin Density), 3D NICS fields & shielding tensors, 2D plane slicing, molecule editor, and interactive BDF trajectory player (`.mp4`, Blender, POV-Ray). |
-| **[BatchMol](https://github.com/BatchMol)** | High-Throughput CLI Engine | Automated trajectory processing with orbital phase stabilization, batch NICS probe placement, and compilation into `.bdf` archives or Blender/POV-Ray assets. |
-| **[MolVista](https://github.com/MolVista)** | Reaction Path GUI | Interactive Kabsch alignment, automated atom mapping, segment stitching, and energy profile splicing for multi-step IRC pathways. |
-| **[MolAlign](https://github.com/MolAlign)** | Trajectory Stitching CLI | Chained "Domino" alignment, automatic trajectory reversal, RMSD-based frame bridging, and batch input generation (`_split.py`). |
-| **[MolSuite](https://github.com/MolSuite)** | Standalone Distributions | Pre-packaged, isolated Python environments for **Linux (x86_64 & ARM64)** and **Windows (x64)** (macOS app bundles are available in each tool's Releases). |
+| **[OrbVista](https://github.com/ts-quantum/OrbVista)** | Interactive 3D Workstation | Volumetric visualization (MOs, ESP, Spin Density), 3D NICS fields & shielding tensors, 2D plane slicing, molecule editor, and interactive BDF trajectory player (`.mp4`, Blender, POV-Ray). |
+| **[BatchMol](https://github.com/ts-quantum/)** | High-Throughput CLI Engine | Automated trajectory processing with orbital phase stabilization, batch NICS probe placement, and compilation into `.bdf` archives or Blender/POV-Ray assets. |
+| **[MolVista](https://github.com/ts-quantum/)** | Reaction Path GUI | Interactive Kabsch alignment, automated atom mapping, segment stitching, and energy profile splicing for multi-step IRC pathways. |
+| **[MolAlign](https://github.com/ts-quantum/)** | Trajectory Stitching CLI | Chained "Domino" alignment, automatic trajectory reversal, RMSD-based frame bridging, and batch input generation (`_split.py`). |
+| **[MolSuite](https://github.com/ts-quantum/)** | Standalone Distributions | Pre-packaged, isolated Python environments for **Linux (x86_64 & ARM64)** and **Windows (x64)** (macOS app bundles are available in each tool's Releases). |
 
 ---
 
