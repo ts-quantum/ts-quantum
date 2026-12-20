@@ -3,6 +3,7 @@
 I develop open-source scientific software designed to bridge the gap between raw quantum chemical simulations and publication-grade 3D visualizations & animations.
 
 🌐 **Project Website, Tutorials & Case Studies:** [https://ts-quantum.github.io](https://ts-quantum.github.io)
+
 🎬 **YouTube Channel (3D Animations):** [YouTube](https://youtube.com/@xyz-k6)
 
 ### 🧬 The MoleculeSuite Ecosystem
